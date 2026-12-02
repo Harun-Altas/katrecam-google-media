@@ -1,0 +1,2 @@
+# kurumsal
+Onaylı paylaşım görselleri.
